@@ -34,3 +34,9 @@ For any issues or feedback, feel free to reach out:
 The **Vortex Theme** is licensed under the [MIT License](LICENSE).
 
 Enjoy using the **Vortex Theme** and customize your Obsidian workspace for a beautiful note-taking experience!
+
+---
+
+<p align="center">
+  Made with ❤️ by <a href="https://github.com/abhimangs">Abhiman G S</a>
+</p>
